@@ -33,7 +33,7 @@
 #### 🌐 Frontend Development
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&perline=6&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=6&theme=dark" />
   </a>
 </p>
 
@@ -47,14 +47,14 @@
 #### 🗄️ Database Management
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=2&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=postgresql,mysql&perline=2&theme=dark" />
   </a>
 </p>
 
 #### 🛠️ Tools, Environment & Deployment
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&perline=3&theme=dark" />
   </a>
 </p>
 
